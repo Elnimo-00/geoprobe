@@ -1,0 +1,9 @@
+# large or regenerated outputs
+acts/
+logs/
+results/
+hf_cache/
+data/traces_*.jsonl
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
